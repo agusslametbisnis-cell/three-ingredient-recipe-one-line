@@ -8,7 +8,7 @@ import os
 
 ENTRY = (
     "Simmer 400g tinned tomatoes in 50g butter for 25 minutes, "
-    "till sweet, orange and silky; toss with 200g spaghetti "
+    "till sweet, brick-orange and silky; toss with 200g spaghetti "
     "and pasta water—trattoria velvet."
 )
 
